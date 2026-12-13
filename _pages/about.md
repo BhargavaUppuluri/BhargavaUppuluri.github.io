@@ -25,7 +25,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-
 Hi! I'm Bhargava, and I'm an MSR student at Carnegie Mellon, advised by [Prof. Jeff Schneider](https://www.cs.cmu.edu/~schneide/). I'm currently researching post-training and continual learning of robot policies, and to this end, I'm investigating topics at the intersection of generative modeling, reinforcement learning, and self-supervised methods. I'm especially interested in these questions.
 
 - What critics are the best for generalist robot policies? Do we need critics at all?

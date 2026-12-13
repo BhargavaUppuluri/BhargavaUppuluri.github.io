@@ -5,6 +5,7 @@ title: Resume
 nav: true
 nav_order: 5
 ---
+
 <!DOCTYPE html>
 <html>
 <head>
