@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-04-11
+date: 2026-08-24
 inline: true
 related_posts: false
 ---
 
-In Fall 2026, I'll be joining the MSR program at Carnegie Mellon University!
+Joined MS in Robotics at Carnegie Mellon University.

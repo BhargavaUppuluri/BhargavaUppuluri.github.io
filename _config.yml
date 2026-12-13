@@ -8,7 +8,9 @@ middle_name:
 last_name: Uppuluri
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   RL and robotics researcher.
-footer_text: This website is a modified version of the popular al-folio theme.
+footer_text: >-
+  This website is a modified version of the popular al-folio theme.
+  <span class="float-right">Updated December 2026</span>
 keywords: Robotics, Reinforcement Learning, Generative Modeling, Foundation Models, LLMs, VLMs
 lang: en
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
